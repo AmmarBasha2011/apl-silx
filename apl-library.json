@@ -1,0 +1,20 @@
+{
+  "name": "silx",
+  "package": "silx",
+  "version": "1.0.0",
+  "title": "مكتبة silx للغة APL",
+  "description": "مكتبة silx للغة APL. كلمات عربية للغة APL تلف حزمة silx.",
+  "entry": "silx_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "silx"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "silx"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-silx"
+}
